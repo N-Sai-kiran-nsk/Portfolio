@@ -1,1 +1,44 @@
-/* You can add global styles to this file, and also import other style files */
+/* Reset & Normalization */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Global font */
+body {
+  font-family: 'Inter', sans-serif;
+  background: powderblue;
+  color: #111;
+  line-height: 1.5;
+}
+
+/* Smooth scrolling for single-page sections */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Section + layout base */
+section {
+  max-width: 1100px;
+  margin: auto;
+  padding: 60px 20px;
+}
+
+/* Headings consistency */
+h1, h2, h3 {
+  font-weight: 600;
+  color: #111;
+  margin-bottom: 20px;
+}
+
+/* Responsive behavior */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Links */
+a {
+  color: blue;
+}

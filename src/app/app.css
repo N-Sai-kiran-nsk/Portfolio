@@ -1,0 +1,13 @@
+:host {
+  display: block;
+  font-family: 'Inter', sans-serif;
+  color: #011305;
+}
+section {
+  max-width: 1100px;
+  margin: auto;
+  padding: 60px 20px;
+}
+html {
+  scroll-behavior: smooth;
+}
